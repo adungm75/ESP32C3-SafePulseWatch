@@ -1,0 +1,22 @@
+PASS NVS init, invalid blob, RAM delivery, write retry and commit recovery
+PASS HTTPS, late ACK, unknown ID, rotation, delegation and release
+PASS full queue, release on late ACK and RAM backlog admission
+PASS PWM 20 pulses/10 s, FN countdown cancel, local silence, OLED returns and sleeps
+PASS OLED sleep I2C failure, retry, wake and redraw
+PASS weak periodic signal HR only, discordant channels rejected
+PASS 75 BPM under three slow drift levels, drift alone rejected
+PASS uncorrelated noise and missing red pulsation rejected
+PASS wrist modulation, threshold hysteresis, short dropouts and OLED battery
+replay 1 samples=950 progress=0 BPM=75 SpO2=95
+replay 2 samples=950 progress=0 BPM=75 SpO2=95
+replay 3 samples=950 progress=50 BPM=75 SpO2=95
+PASS adaptive exposure, separate channels, flat and clipping fallback
+PASS actual gaps, contact loss, flat signal and sensor timeout
+PASS FIFO backlog and repeated BLE measurement requests
+PASS OLED error frames, FIFO pointer/data faults, overflow and synthetic 75 BPM / 95%
+sine: within 2 bpm=300, other readings=0, rejected=0
+modulation: within 2 bpm=300, other readings=0, rejected=0
+shared noise on sine: within 2 bpm=300, other readings=0, rejected=0
+shared random: within 2 bpm=0, other readings=0, rejected=300
+independent random: within 2 bpm=0, other readings=0, rejected=300
+varying depth: within 2 bpm=736, other readings=0, rejected=164
